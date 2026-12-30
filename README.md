@@ -1,6 +1,9 @@
-<div align="center">
+<p align="right">
+  🌐 <strong>English</strong> · <a href="README.es.md">Español (ES)</a> · <a href="README.es-419.md">Español (LatAm)</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.pt-PT.md">Português (PT)</a><br>
+  <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pl.md">Polski</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-Hans.md">简体中文</a>
+</p>
 
-**English** · [Español](README.es.md)
+<div align="center">
 
 # OpenJump Studio
 
