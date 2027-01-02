@@ -13,7 +13,7 @@
 
 **[App Storeからダウンロード](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · 無料・オープンソース · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · 無料・オープンソース · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ iOS 16+ · 無料・オープンソース · [GPL-3.0-or-later](https://www.gnu.
 
 ## プライバシー
 
-分析は端末内で行います。アカウント登録や定期購入は不要で、広告表示や利用状況の追跡もありません。共有する内容は自分で選べます。手動バックアップは暗号化されません。アプリ内に保存した動画は端末のiCloudバックアップに含まれないため、元の動画を残すか、ZIPバックアップに含めてください。 [アプリのプライバシー](https://apps.apple.com/app/id6850424731#privacy)
+分析は端末内で行います。アカウント登録や定期購入は不要で、広告表示や利用状況の追跡もありません。共有する内容は自分で選べます。手動バックアップは暗号化されません。アプリ内に保存した動画は端末のiCloudバックアップに含まれないため、元の動画を残すか、ZIPバックアップに含めてください。 [アプリのプライバシー](PRIVACY.md)
 
 ## サポート
 

@@ -1,0 +1,21 @@
+version: 1
+bundleID: com.openjump.app
+product: OpenJumpApple
+iconPath: Resources/AppIcon.png
+infoPath: Config/Info.plist
+resources:
+  - Config/PrivacyInfo.xcprivacy
+  - Sources/OpenJumpApple/Resources/de.lproj
+  - Sources/OpenJumpApple/Resources/en.lproj
+  - Sources/OpenJumpApple/Resources/es.lproj
+  - Sources/OpenJumpApple/Resources/es-419.lproj
+  - Sources/OpenJumpApple/Resources/fr.lproj
+  - Sources/OpenJumpApple/Resources/hi.lproj
+  - Sources/OpenJumpApple/Resources/it.lproj
+  - Sources/OpenJumpApple/Resources/ja.lproj
+  - Sources/OpenJumpApple/Resources/ko.lproj
+  - Sources/OpenJumpApple/Resources/pl.lproj
+  - Sources/OpenJumpApple/Resources/pt-BR.lproj
+  - Sources/OpenJumpApple/Resources/pt-PT.lproj
+  - Sources/OpenJumpApple/Resources/tr.lproj
+  - Sources/OpenJumpApple/Resources/zh-Hans.lproj

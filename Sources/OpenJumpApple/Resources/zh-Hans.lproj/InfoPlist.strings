@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "录制跳跃和杠铃视频以进行动作分析。视频保留在此设备上，不会自动保存到照片图库。";
+"NSPhotoLibraryAddUsageDescription" = "在您选择保存时，将导出的 OpenJump 分享卡片和分析视频保存到照片图库。";
+
+"NSPhotoLibraryUsageDescription" = "优先使用本机原始视频以更快打开。原始视频可能包含已剪掉的片段和已静音的声音。";

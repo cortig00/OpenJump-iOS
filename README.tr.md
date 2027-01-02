@@ -13,7 +13,7 @@ Video çekin veya Fotoğraflar’dan bir video seçin. Her denemeyi kare kare in
 
 **[App Store’dan indirin](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Ücretsiz ve açık kaynaklı · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Ücretsiz ve açık kaynaklı · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Kamerayı sabit tutun, aynı çekim açısını ve test protokolünü kullanın.
 
 ## Gizlilik
 
-Analiz cihazınızda yapılır. Hesap, abonelik, reklam veya kullanım takibi yoktur. Ne paylaşacağınıza siz karar verirsiniz. Elle oluşturulan yedekler şifrelenmez. iCloud cihaz yedekleri uygulamada arşivlenen videoları içermez. Orijinalleri saklayın veya videoları ZIP yedeğine ekleyin. [Uygulama gizliliği](https://apps.apple.com/app/id6850424731#privacy)
+Analiz cihazınızda yapılır. Hesap, abonelik, reklam veya kullanım takibi yoktur. Ne paylaşacağınıza siz karar verirsiniz. Elle oluşturulan yedekler şifrelenmez. iCloud cihaz yedekleri uygulamada arşivlenen videoları içermez. Orijinalleri saklayın veya videoları ZIP yedeğine ekleyin. [Uygulama gizliliği](PRIVACY.md)
 
 ## Destek
 

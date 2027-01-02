@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Registra video di salti e bilanciere per l’analisi del movimento. I video restano su questo dispositivo e non vengono salvati automaticamente in Foto.";
+"NSPhotoLibraryAddUsageDescription" = "Salva nella libreria Foto le schede di condivisione e i video di analisi esportati quando scegli di salvarli.";
+
+"NSPhotoLibraryUsageDescription" = "Apri i video più velocemente con l’originale locale, se disponibile. Può includere scene tagliate e audio disattivato.";

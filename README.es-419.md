@@ -14,7 +14,7 @@ y sigue tu evolución entre sesiones, incluso sin conexión.
 
 **[Descargar en App Store](https://apps.apple.com/mx/app/id6850424731)** · [OpenJump para Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Gratis y de código abierto · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Gratis y de código abierto · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -49,7 +49,21 @@ Para comparar sesiones, mantén la cámara fija y repite el mismo ángulo de gra
 
 ## Privacidad
 
-OpenJump procesa los videos en tu dispositivo, sin cuentas, suscripciones, anuncios ni analítica de uso. Tú decides qué compartir. Las copias manuales se guardan sin cifrar y las copias del dispositivo en iCloud excluyen los videos archivados en la app. Conserva los originales o incluye los videos en una copia ZIP. Consulta la [política de privacidad](https://apps.apple.com/mx/app/id6850424731#privacy).
+OpenJump procesa los videos en tu dispositivo, sin cuentas, suscripciones, anuncios ni analítica de uso. Tú decides qué compartir. Las copias manuales se guardan sin cifrar y las copias del dispositivo en iCloud excluyen los videos archivados en la app. Conserva los originales o incluye los videos en una copia ZIP. Consulta la [política de privacidad](PRIVACY.md).
+
+## Compilar desde Linux
+
+La aplicación para iOS utiliza SwiftUI y AVFoundation. El módulo multiplataforma `OpenJumpCore` contiene la lógica de medición y almacenamiento.
+
+El entorno de desarrollo utiliza Swift 6.4+, [xtool](https://xtool.sh) 1.25+ configurado con el SDK de iOS, las cabeceras de desarrollo de SQLite y `pkg-config`. La comprobación de compatibilidad requiere además `llvm-objdump` y `llvm-nm`.
+
+```bash
+git clone https://github.com/cortig00/OpenJump-iOS.git
+cd OpenJump-iOS
+./scripts/check.sh
+```
+
+El script ejecuta las pruebas multiplataforma, compila la aplicación y comprueba la compatibilidad de SwiftUI con iOS 16. Usa `swift test` para ejecutar solo esas pruebas o `xtool dev run` para instalar la app en un iPhone conectado una vez configurada la firma.
 
 ## Ayuda
 

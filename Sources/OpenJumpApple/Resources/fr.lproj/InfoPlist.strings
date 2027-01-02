@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Enregistrez des vidéos de sauts et d’haltérophilie pour l’analyse du mouvement. Les vidéos restent sur cet appareil et ne sont pas enregistrées automatiquement dans Photos.";
+"NSPhotoLibraryAddUsageDescription" = "Enregistrez dans votre photothèque les cartes de partage et les vidéos d’analyse exportées lorsque vous choisissez de les sauvegarder.";
+
+"NSPhotoLibraryUsageDescription" = "Ouvrez vos vidéos plus vite avec l’original local si disponible. Il peut inclure des scènes coupées et du son désactivé.";

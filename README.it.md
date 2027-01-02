@@ -13,7 +13,7 @@ Registra un video o scegline uno da Foto. Esamina ogni prova fotogramma per foto
 
 **[Scarica sull’App Store](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Gratis e open source · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Gratis e open source · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Mantieni la fotocamera ferma e usa la stessa angolazione e lo stesso protocollo.
 
 ## Privacy
 
-L’analisi avviene sul dispositivo, senza account, abbonamenti, pubblicità o monitoraggio dell’uso. Decidi tu cosa condividere. I backup manuali non sono cifrati. I backup iCloud del dispositivo escludono i video archiviati nell’app. Conserva gli originali o includili in un backup ZIP. [Privacy dell’app](https://apps.apple.com/app/id6850424731#privacy)
+L’analisi avviene sul dispositivo, senza account, abbonamenti, pubblicità o monitoraggio dell’uso. Decidi tu cosa condividere. I backup manuali non sono cifrati. I backup iCloud del dispositivo escludono i video archiviati nell’app. Conserva gli originali o includili in un backup ZIP. [Privacy dell’app](PRIVACY.md)
 
 ## Assistenza
 

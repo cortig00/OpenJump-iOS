@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Hareket analizi için atlayış ve halter videoları kaydedin. Videolar bu cihazda kalır ve Fotoğraflar’a otomatik olarak kaydedilmez.";
+"NSPhotoLibraryAddUsageDescription" = "Kaydetmeyi seçtiğinizde dışa aktarılan OpenJump paylaşım kartlarını ve analiz videolarını Fotoğraflar arşivinize kaydedin.";
+
+"NSPhotoLibraryUsageDescription" = "Varsa cihazdaki özgün dosyayla videoları daha hızlı açın. Kesilen sahneler ve sessize alınan sesler de yer alabilir.";

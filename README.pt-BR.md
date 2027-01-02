@@ -13,7 +13,7 @@ Grave um vídeo ou escolha um no app Fotos. Analise cada tentativa quadro a quad
 
 **[Baixar na App Store](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Grátis e de código aberto · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Grátis e de código aberto · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Mantenha a câmera fixa e use o mesmo ângulo e protocolo de teste. A escolha do
 
 ## Privacidade
 
-A análise é feita no aparelho, sem conta, assinatura, anúncios ou análise de uso. Você escolhe o que compartilhar. Backups manuais não são criptografados. O backup do aparelho no iCloud exclui vídeos arquivados no app. Guarde os originais ou inclua os vídeos em um backup ZIP. [Privacidade do app](https://apps.apple.com/app/id6850424731#privacy)
+A análise é feita no aparelho, sem conta, assinatura, anúncios ou análise de uso. Você escolhe o que compartilhar. Backups manuais não são criptografados. O backup do aparelho no iCloud exclui vídeos arquivados no app. Guarde os originais ou inclua os vídeos em um backup ZIP. [Privacidade do app](PRIVACY.md)
 
 ## Suporte
 

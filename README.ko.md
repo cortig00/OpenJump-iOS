@@ -13,7 +13,7 @@
 
 **[App Store에서 다운로드](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · 무료 오픈 소스 앱 · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · 무료 오픈 소스 앱 · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ iOS 16+ · 무료 오픈 소스 앱 · [GPL-3.0-or-later](https://www.gnu.org/li
 
 ## 개인정보 보호
 
-모든 분석은 기기에서 이루어집니다. 계정이나 구독이 필요 없으며 광고나 사용 추적도 없습니다. 공유할 내용은 직접 선택합니다. 수동 백업은 암호화되지 않습니다. 앱에 보관한 영상은 iCloud 기기 백업에서 제외되므로 원본을 보관하거나 ZIP 백업에 포함하세요. [앱 개인정보 보호](https://apps.apple.com/app/id6850424731#privacy)
+모든 분석은 기기에서 이루어집니다. 계정이나 구독이 필요 없으며 광고나 사용 추적도 없습니다. 공유할 내용은 직접 선택합니다. 수동 백업은 암호화되지 않습니다. 앱에 보관한 영상은 iCloud 기기 백업에서 제외되므로 원본을 보관하거나 ZIP 백업에 포함하세요. [앱 개인정보 보호](PRIVACY.md)
 
 ## 지원
 

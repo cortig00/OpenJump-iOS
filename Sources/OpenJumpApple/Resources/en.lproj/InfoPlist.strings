@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Record jump and barbell videos for movement analysis. Videos stay on this device and are not saved to Photos automatically.";
+"NSPhotoLibraryAddUsageDescription" = "Save exported OpenJump share cards and analysis videos to your Photo Library when you choose to save them.";
+
+"NSPhotoLibraryUsageDescription" = "Open selected videos faster using the local original when available. This can include trimmed footage and muted audio.";

@@ -13,7 +13,7 @@ Nimm ein Video auf oder wähle eines aus der Fotos-App. Analysiere jeden Versuch
 
 **[Im App Store laden](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Kostenlos und quelloffen · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Kostenlos und quelloffen · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Halte die Kamera ruhig und behalte Aufnahmewinkel und Testablauf bei. Bildauswah
 
 ## Datenschutz
 
-Die Analyse läuft auf deinem Gerät, ohne Konto, Abo, Werbung oder Nutzungsanalyse. Du entscheidest, was du teilst. Manuelle Sicherungen sind unverschlüsselt. iCloud-Gerätesicherungen enthalten keine in der App archivierten Videos. Behalte die Originale oder nimm sie in eine ZIP-Sicherung auf. [Datenschutz der App](https://apps.apple.com/app/id6850424731#privacy)
+Die Analyse läuft auf deinem Gerät, ohne Konto, Abo, Werbung oder Nutzungsanalyse. Du entscheidest, was du teilst. Manuelle Sicherungen sind unverschlüsselt. iCloud-Gerätesicherungen enthalten keine in der App archivierten Videos. Behalte die Originale oder nimm sie in eine ZIP-Sicherung auf. [Datenschutz der App](PRIVACY.md)
 
 ## Hilfe
 

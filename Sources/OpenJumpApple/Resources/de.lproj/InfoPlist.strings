@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Nimm Sprung- und Langhantelvideos zur Bewegungsanalyse auf. Videos bleiben auf diesem Gerät und werden nicht automatisch in Fotos gespeichert.";
+"NSPhotoLibraryAddUsageDescription" = "Speichere exportierte OpenJump-Karten und Analysevideos in deiner Fotomediathek, wenn du sie sichern möchtest.";
+
+"NSPhotoLibraryUsageDescription" = "Öffnet Videos schneller mit dem lokalen Original, falls verfügbar. Es kann herausgeschnittene Szenen und stummgeschalteten Ton enthalten.";

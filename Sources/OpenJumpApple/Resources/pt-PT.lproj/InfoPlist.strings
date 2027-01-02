@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Grave vídeos de saltos e barra para análise de movimento. Os vídeos permanecem neste dispositivo e não são guardados automaticamente em Fotografias.";
+"NSPhotoLibraryAddUsageDescription" = "Guarde na sua fototeca os cartões de partilha e vídeos de análise exportados quando optar por guardá-los.";
+
+"NSPhotoLibraryUsageDescription" = "Abra vídeos mais depressa com o original local, se disponível. Pode incluir cenas cortadas e áudio silenciado.";

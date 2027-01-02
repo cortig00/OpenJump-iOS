@@ -13,7 +13,7 @@ Nagraj film lub wybierz go z aplikacji Zdjęcia. Analizuj każdą próbę klatka
 
 **[Pobierz z App Store](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Bezpłatna aplikacja z otwartym kodem źródłowym · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Bezpłatna aplikacja z otwartym kodem źródłowym · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Ustaw kamerę stabilnie i zachowaj ten sam kąt nagrania oraz protokół testu. 
 
 ## Prywatność
 
-Analiza odbywa się na urządzeniu bez konta, subskrypcji, reklam ani śledzenia aktywności. Ty decydujesz, co udostępniasz. Ręczne kopie zapasowe są nieszyfrowane. Kopie urządzenia w iCloud pomijają filmy z archiwum aplikacji. Zachowaj oryginały lub dodaj filmy do kopii ZIP. [Prywatność aplikacji](https://apps.apple.com/app/id6850424731#privacy)
+Analiza odbywa się na urządzeniu bez konta, subskrypcji, reklam ani śledzenia aktywności. Ty decydujesz, co udostępniasz. Ręczne kopie zapasowe są nieszyfrowane. Kopie urządzenia w iCloud pomijają filmy z archiwum aplikacji. Zachowaj oryginały lub dodaj filmy do kopii ZIP. [Prywatność aplikacji](PRIVACY.md)
 
 ## Pomoc
 

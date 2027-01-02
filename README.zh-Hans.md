@@ -13,7 +13,7 @@
 
 **[在 App Store 下载](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · 免费开源 · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · 免费开源 · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ iOS 16+ · 免费开源 · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3
 
 ## 隐私
 
-分析在设备上完成，无需账号或订阅，没有广告，也不跟踪使用情况。分享内容由你决定。手动备份未经加密。设备的 iCloud 备份不包含应用内归档的视频，请保留原始视频或将其加入 ZIP 备份。 [应用隐私](https://apps.apple.com/app/id6850424731#privacy)
+分析在设备上完成，无需账号或订阅，没有广告，也不跟踪使用情况。分享内容由你决定。手动备份未经加密。设备的 iCloud 备份不包含应用内归档的视频，请保留原始视频或将其加入 ZIP 备份。 [应用隐私](PRIVACY.md)
 
 ## 支持
 

@@ -13,7 +13,7 @@ Filmez un essai ou choisissez une vidéo dans Photos. Analysez chaque mouvement 
 
 **[Télécharger dans l’App Store](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Gratuit et open source · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Gratuit et open source · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Gardez la caméra fixe et conservez le même angle de prise de vue et le même p
 
 ## Confidentialité
 
-L’analyse reste sur votre appareil, sans compte, abonnement, publicité ni suivi d’utilisation. Vous choisissez ce que vous partagez. Les sauvegardes manuelles ne sont pas chiffrées. Les sauvegardes iCloud de l’appareil excluent les vidéos archivées dans l’app. Conservez les originaux ou ajoutez-les à une sauvegarde ZIP. [Confidentialité de l’app](https://apps.apple.com/app/id6850424731#privacy)
+L’analyse reste sur votre appareil, sans compte, abonnement, publicité ni suivi d’utilisation. Vous choisissez ce que vous partagez. Les sauvegardes manuelles ne sont pas chiffrées. Les sauvegardes iCloud de l’appareil excluent les vidéos archivées dans l’app. Conservez les originaux ou ajoutez-les à une sauvegarde ZIP. [Confidentialité de l’app](PRIVACY.md)
 
 ## Assistance
 

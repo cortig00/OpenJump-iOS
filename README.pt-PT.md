@@ -13,7 +13,7 @@ Grava um vídeo ou escolhe um na aplicação Fotografias. Analisa cada tentativa
 
 **[Descarregar na App Store](https://apps.apple.com/app/id6850424731)** · [OpenJump · Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Gratuito e de código aberto · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Gratuito e de código aberto · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -48,7 +48,7 @@ Mantém a câmara fixa e usa o mesmo ângulo e protocolo de teste. A escolha dos
 
 ## Privacidade
 
-A análise decorre no dispositivo, sem conta, subscrição, publicidade ou análise de utilização. Tu decides o que partilhar. As cópias de segurança manuais não são cifradas. As cópias do dispositivo em iCloud excluem os vídeos arquivados na aplicação. Guarda os originais ou inclui os vídeos numa cópia ZIP. [Privacidade da aplicação](https://apps.apple.com/app/id6850424731#privacy)
+A análise decorre no dispositivo, sem conta, subscrição, publicidade ou análise de utilização. Tu decides o que partilhar. As cópias de segurança manuais não são cifradas. As cópias do dispositivo em iCloud excluem os vídeos arquivados na aplicação. Guarda os originais ou inclui os vídeos numa cópia ZIP. [Privacidade da aplicação](PRIVACY.md)
 
 ## Apoio
 

@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "動作分析のためにジャンプやバーベルのビデオを録画します。ビデオはこのデバイスに留まり、写真に自動保存されません。";
+"NSPhotoLibraryAddUsageDescription" = "保存を選択したときに、書き出したOpenJumpの共有カードや分析ビデオを写真ライブラリに保存します。";
+
+"NSPhotoLibraryUsageDescription" = "端末に元の動画がある場合は、それを使ってすばやく開きます。カットした場面や消音した音声が含まれることがあります。";

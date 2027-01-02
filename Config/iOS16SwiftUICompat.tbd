@@ -1,0 +1,10 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ arm64-ios, arm64e-ios ]
+install-name:    '/System/Library/Frameworks/SwiftUI.framework/SwiftUI'
+exports:
+  - targets:         [ arm64-ios, arm64e-ios ]
+    symbols:
+      - '_$s7SwiftUI16_FixedSizeLayoutVAA12ViewModifierAAMc'
+      - '_$ss5NeverO7SwiftUI4ViewACMc'
+...

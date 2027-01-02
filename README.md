@@ -14,7 +14,7 @@ and track progress across sessions, even when you’re offline.
 
 **[Download on the App Store](https://apps.apple.com/app/id6850424731)** · [OpenJump for Android](https://github.com/cortig00/OpenJump)
 
-iOS 16+ · Free and open source · [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html)
+iOS 16+ · Free and open source · [GPL-3.0-or-later](LICENSE)
 
 </div>
 
@@ -49,7 +49,21 @@ For more consistent results, keep the camera steady and use the same angle and t
 
 ## Privacy
 
-OpenJump runs on your device without an account, subscription, ads or analytics. You decide what to share. Manual backups are unencrypted, and iCloud device backups exclude videos archived in the app. Keep the originals or include the videos in a ZIP backup. See the [privacy policy](https://apps.apple.com/app/id6850424731#privacy).
+OpenJump runs on your device without an account, subscription, ads or analytics. You decide what to share. Manual backups are unencrypted, and iCloud device backups exclude videos archived in the app. Keep the originals or include the videos in a ZIP backup. See the [privacy policy](PRIVACY.md).
+
+## Build from Linux
+
+The iOS app uses SwiftUI and AVFoundation. Its measurement and storage code lives in the portable Swift package target `OpenJumpCore`.
+
+The development setup uses Swift 6.4+, [xtool](https://xtool.sh) 1.25+ configured with the iOS SDK, SQLite development headers and `pkg-config`. The compatibility check also needs `llvm-objdump` and `llvm-nm`.
+
+```bash
+git clone https://github.com/cortig00/OpenJump-iOS.git
+cd OpenJump-iOS
+./scripts/check.sh
+```
+
+The script runs the portable tests, builds the iOS app and checks SwiftUI compatibility with iOS 16. Use `swift test` for the portable tests alone or `xtool dev run` to install on a connected iPhone after setting up signing.
 
 ## Support
 

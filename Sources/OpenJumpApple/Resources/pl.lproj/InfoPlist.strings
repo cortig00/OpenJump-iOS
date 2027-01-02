@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Nagrywaj filmy ze skokami i sztangą do analizy ruchu. Filmy pozostają na tym urządzeniu i nie są automatycznie zapisywane w Zdjęciach.";
+"NSPhotoLibraryAddUsageDescription" = "Zapisuj wyeksportowane karty udostępniania i filmy z analizą w bibliotece Zdjęcia, gdy zdecydujesz się je zapisać.";
+
+"NSPhotoLibraryUsageDescription" = "Otwieraj filmy szybciej, korzystając z lokalnego oryginału, jeśli jest dostępny. Może zawierać wycięte sceny i wyciszony dźwięk.";
